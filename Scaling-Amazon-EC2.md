@@ -19,6 +19,9 @@ Suppose that you are preparing to launch an application on Amazon EC2 instances.
 
 When you create an Auto Scaling group, you can set the minimum number of Amazon EC2 instances. The minimum capacity is the number of Amazon EC2 instances that launch immediately after you have created the Auto Scaling group. In this example, the Auto Scaling group has a minimum capacity of one Amazon EC2 instance.
 
+![image](https://user-images.githubusercontent.com/40449290/204549283-13013e43-5236-4cd5-98d7-ef2daa4f8f27.png)
+
+
 Next, you can set the desired capacity at two Amazon EC2 instances even though your application needs a minimum of a single Amazon EC2 instance to run.
 
 If you do not specify the desired number of Amazon EC2 instances in an Auto Scaling group, the desired capacity defaults to your minimum capacity.
