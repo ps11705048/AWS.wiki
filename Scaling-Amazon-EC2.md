@@ -13,7 +13,7 @@ Within Amazon EC2 Auto Scaling, you can use two approaches: dynamic scaling and 
 2. Predictive scaling automatically schedules the right number of Amazon EC2 instances based on predicted demand.
 To Scale faster, you can use dynamic scaling and predictive scaling together.
 
-**Example **: In the cloud, computing power is a programmatic resource, so you can take a more flexible approach to the issue of scaling. By adding Amazon EC2 Auto Scaling to an application, you can add new instances to the application when necessary and terminate them when no longer needed.
+**Example**: In the cloud, computing power is a programmatic resource, so you can take a more flexible approach to the issue of scaling. By adding Amazon EC2 Auto Scaling to an application, you can add new instances to the application when necessary and terminate them when no longer needed.
 
 Suppose that you are preparing to launch an application on Amazon EC2 instances. When configuring the size of your Auto Scaling group, you might set the minimum number of Amazon EC2 instances at one. This means that at all times, there must be at least one Amazon EC2 instance running.
 
