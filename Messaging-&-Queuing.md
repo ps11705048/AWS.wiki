@@ -8,7 +8,7 @@ In Amazon SNS, subscribers can be web servers, email addresses, AWS Lambda funct
 
 **Example:**
 
-Publishing updates from a single topic
+**Publishing updates from a single topic**
 
 ![image](https://user-images.githubusercontent.com/40449290/204747674-8e09c5b1-fd15-4be9-850c-7e5daaf1bf7c.png)
 
@@ -18,7 +18,7 @@ Suppose that the coffee shop has a single newsletter that includes updates from 
 After a while, some customers express that they would prefer to receive separate newsletters for only the specific topics that interest them. The coffee shop owners decide to try this approach.
 
 
-Publishing updates from multiple topics
+**Publishing updates from multiple topics**
 
 ![image](https://user-images.githubusercontent.com/40449290/204747627-90f17e93-5b01-44cc-834d-94a418cad9ba.png)
 
