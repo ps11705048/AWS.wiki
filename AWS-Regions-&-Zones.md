@@ -1,4 +1,5 @@
 **Selecting a Region**
+
 When determining the right Region for your services, data, and applications, consider the following four business factors. 
 
 **Compilance with data governance and legal requirements**
