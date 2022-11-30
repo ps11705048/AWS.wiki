@@ -8,7 +8,7 @@ In this approach to application architecture, if a single component fails, other
 
 To help maintain application availability when a single component fails, you can design your application through a **microservices approach**.
 
-**microservices approach**
+**Microservices approach**
 
 In a microservices approach, application components are loosely coupled. In this case, if a single component fails, the other components continue to work because they are communicating with each other. The loose coupling prevents the entire application from failing. 
 
