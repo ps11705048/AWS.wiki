@@ -13,3 +13,7 @@ Instead of requiring your customers to get  their data from Brazil, you can cach
 Customer
 
 When a customer in china requests one of your files, amazon cloudFront retrives the file from the cache in the edge location and delivers the file to the customer. The file is delivered to the customer faster because it came from the edge location near China instead of the original source in Brazil.
+
+AWS Outposts
+
+A fully operational mini region setup inside your own data center. All the operations and functions are handled by AWS.
