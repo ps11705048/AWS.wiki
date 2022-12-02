@@ -40,3 +40,5 @@ A best practice is to run applications across at least two Availability Zones in
 ![image](https://user-images.githubusercontent.com/40449290/204789871-60c359df-f240-47b2-86ab-e39b403f159a.png)
 
 If us-west-1a were to fail, your application would still be running in us-west-1b.
+
+**A region consists of two or more availability zones**
