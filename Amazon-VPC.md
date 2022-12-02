@@ -2,7 +2,7 @@
 
 Imagine the millions of customers who use AWS services. Also, imagine the millions of resources that these customers have created, such as Amazon EC2 instances. Without boundaries around all of these resources, network traffic would be able to flow between them unrestricted.
 
-A networking service that you use to establish boundaries around your AWS resources is **Amazon VPC **
+A networking service that you use to establish boundaries around your AWS resources is **Amazon VPC**
 
 A VPC lets you provision a logically isolated section of the AWS cloud where you can launch AWS resources in a virtual network that you define. These resources can be public facing so they have access to the internet or private with no internet access, usually for backend services like databases or application servers. The public and private grouping of resources are known as **subnets** and they ranges of IP addresses in your VPC.
 
