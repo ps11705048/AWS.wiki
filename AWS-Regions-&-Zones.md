@@ -42,3 +42,5 @@ A best practice is to run applications across at least two Availability Zones in
 If us-west-1a were to fail, your application would still be running in us-west-1b.
 
 **A region consists of two or more availability zones**
+
+For example, the South America (São Paulo) Region is sa-east-1. It includes three Availability Zones: sa-east-1a, sa-east-1b, and sa-east-1c.
